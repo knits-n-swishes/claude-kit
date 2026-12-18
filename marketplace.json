@@ -1,0 +1,11 @@
+{
+  "name": "claude-kit",
+  "owner": { "name": "knits-n-swishes" },
+  "plugins": [
+    {
+      "name": "where-tint",
+      "source": "./plugins/where-tint",
+      "description": "Tints the desktop app pink for local sessions and light blue for cloud sessions"
+    }
+  ]
+}
