@@ -6,6 +6,11 @@
       "name": "where-tint",
       "source": "./plugins/where-tint",
       "description": "Tints the desktop app pink for local sessions and light blue for cloud sessions"
+    },
+    {
+      "name": "kit",
+      "source": "./plugins/kit",
+      "description": "Shared skills for a consistent look and feel across accounts"
     }
   ]
 }
