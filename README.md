@@ -7,6 +7,7 @@ Personal Claude Code plugins, kept in one place so every account and session can
 - **where-tint**: colors the Claude desktop app by where the session runs. Local sessions are pink, cloud sessions are light blue, so you can tell them apart at a glance. Light and dark mode both supported. Terminal sessions are unchanged.
 - **kit**: shared skills, installed together.
   - `bluf`: bottom line up front. Short answers with no preamble, for the prompt it is attached to.
+  - `rfd`: request for darts. Honest, constructive criticism of rough ideas.
 
 ## Install
 
